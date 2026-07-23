@@ -1,6 +1,6 @@
 buttons:
+  pureAccountSettings: 账户设置
   pureLoginOut: 退出系统
-  pureLogin: 登录
   pureOpenSystemSet: 打开系统配置
   pureReload: 重新加载
   pureCloseCurrentTab: 关闭当前标签页
@@ -30,15 +30,15 @@ panel:
   pureCloseSystemSet: 关闭配置
   pureClearCacheAndToLogin: 清空缓存并返回登录页
   pureClearCache: 清空缓存
-  pureOverallStyle: 整体风格
-  pureOverallStyleLight: 浅色
-  pureOverallStyleLightTip: 清新启航，点亮舒适的工作界面
-  pureOverallStyleDark: 深色
-  pureOverallStyleDarkTip: 月光序曲，沉醉于夜的静谧雅致
-  pureOverallStyleSystem: 自动
-  pureOverallStyleSystemTip: 同步时光，界面随晨昏自然呼应
+  pureThemeMode: 主题模式
+  pureThemeModeLight: 浅色
+  pureThemeModeLightTip: 清新启航，点亮舒适的工作界面
+  pureThemeModeDark: 深色
+  pureThemeModeDarkTip: 月光序曲，沉醉于夜的静谧雅致
+  pureThemeModeSystem: 自动
+  pureThemeModeSystemTip: 同步时光，界面随晨昏自然呼应
   pureThemeColor: 主题色
-  pureLayoutModel: 导航模式
+  pureMenuLayout: 菜单布局
   pureVerticalTip: 左侧菜单，亲切熟悉
   pureHorizontalTip: 顶部菜单，简洁概览
   pureMixTip: 混合菜单，灵活多变
@@ -54,6 +54,10 @@ panel:
   pureTagsStyleCardTip: 卡片标签，高效浏览
   pureTagsStyleChrome: 谷歌
   pureTagsStyleChromeTip: 谷歌风格，经典美观
+  pureFullScreenWatermark: 全屏水印
+  pureEnableWatermark: 水印
+  pureWatermarkText: 文本
+  pureWatermarkTextPlaceholder: 请输入水印文本
   pureInterfaceDisplay: 界面显示
   pureGreyModel: 灰色模式
   pureWeakModel: 色弱模式
@@ -67,19 +71,8 @@ menus:
   purePageNotFound: "404"
   pureAccessDenied: "403"
   pureServerError: "500"
-  purePermission: 权限管理
-  purePermissionPage: 页面权限
-  purePermissionButton: 按钮权限
-  purePermissionButtonRouter: 路由返回按钮权限
-  purePermissionButtonLogin: 登录接口返回按钮权限
 status:
   pureLoad: 加载中...
-  pureMessage: 消息
-  pureNotify: 通知
-  pureTodo: 待办
-  pureNoMessage: 暂无消息
-  pureNoNotify: 暂无通知
-  pureNoTodo: 暂无待办
 login:
   pureUsername: 账号
   purePassword: 密码
@@ -89,3 +82,71 @@ login:
   pureUsernameReg: 请输入账号
   purePassWordReg: 请输入密码
   purePassWordRuleReg: 密码格式应为8-18位数字、字母、符号的任意两种组合
+  pureLoginExpired: 登录已过期，请重新登录
+account:
+  back: 返回
+  profile: 个人信息
+  preferences: 偏好设置
+  securityLog: 安全日志
+  management: 账户管理
+  avatar: 头像
+  updateAvatar: 更新头像
+  nickname: 昵称
+  nicknameRequired: 请输入昵称
+  email: 邮箱
+  phone: 联系电话
+  description: 简介
+  editAvatar: 编辑头像
+  cancel: 取消
+  confirm: 确定
+  updateInfo: 更新信息
+  updateInfoSuccess: 更新信息成功
+  updateAvatarSuccess: 更新头像成功
+  updateAvatarFail: 更新头像失败
+  submitError: 提交失败
+  nicknamePlaceholder: 请输入昵称
+  emailPlaceholder: 请输入邮箱
+  phonePlaceholder: 请输入联系电话
+  descriptionPlaceholder: 请输入简介
+  securityNotice: 安全提醒
+  securityNoticeDesc: 账户安全信息变更时接收站内通知
+  systemNotice: 系统消息
+  systemNoticeDesc: 系统消息将以站内信的形式通知
+  todoNotice: 待办任务
+  todoNoticeDesc: 待办任务将以站内信的形式通知
+  yes: 是
+  no: 否
+  settingUpdated: 设置成功
+  detail: 详情
+  ipAddress: IP 地址
+  address: 地点
+  operatingSystem: 操作系统
+  browser: 浏览器类型
+  time: 时间
+  password: 账户密码
+  passwordSet: 已设置登录密码
+  securityPhone: 密保手机
+  phoneUnbound: 未绑定密保手机
+  securityQuestion: 密保问题
+  questionUnset: 未设置密保问题
+  backupEmail: 备用邮箱
+  emailUnbound: 未绑定备用邮箱
+  edit: 修改
+  integrateApi: 请接入实际业务接口
+tableBar:
+  pureList: 列表
+  pureLarge: 宽松
+  pureDefault: 默认
+  pureSmall: 紧凑
+  pureColumnSettings: 列设置
+  pureCollapse: 折叠
+  pureExpand: 展开
+  pureRefresh: 刷新
+  pureDensity: 密度
+  pureColumnDisplay: 列展示
+  pureReset: 重置
+  pureExitFullScreen: 退出全屏
+  pureFullScreen: 全屏
+  purePinLeft: 固定在左边
+  purePinRight: 固定在右边
+  pureUnpin: 取消固定

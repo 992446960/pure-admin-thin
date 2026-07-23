@@ -8,7 +8,7 @@ type Events = {
   logoChange: boolean;
   tagViewsChange: string;
   changLayoutRoute: string;
-  tagViewsShowModel: string;
+  tagViewsTagsStyle: string;
 };
 
 export const emitter: Emitter<Events> = mitt<Events>();

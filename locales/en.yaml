@@ -1,6 +1,6 @@
 buttons:
+  pureAccountSettings: Account
   pureLoginOut: LoginOut
-  pureLogin: Login
   pureOpenSystemSet: Open System Configs
   pureReload: Reload
   pureCloseCurrentTab: Close CurrentTab
@@ -30,15 +30,15 @@ panel:
   pureCloseSystemSet: Close System Configs
   pureClearCacheAndToLogin: Clear cache and return to login page
   pureClearCache: Clear Cache
-  pureOverallStyle: Overall Style
-  pureOverallStyleLight: Light
-  pureOverallStyleLightTip: Set sail freshly and light up the comfortable work interface
-  pureOverallStyleDark: Dark
-  pureOverallStyleDarkTip: Moonlight Overture, indulge in the tranquility and elegance of the night
-  pureOverallStyleSystem: Auto
-  pureOverallStyleSystemTip: Synchronize time, the interface naturally responds to morning and dusk
+  pureThemeMode: Theme Mode
+  pureThemeModeLight: Light
+  pureThemeModeLightTip: Set sail freshly and light up the comfortable work interface
+  pureThemeModeDark: Dark
+  pureThemeModeDarkTip: Moonlight Overture, indulge in the tranquility and elegance of the night
+  pureThemeModeSystem: Auto
+  pureThemeModeSystemTip: Synchronize time, the interface naturally responds to morning and dusk
   pureThemeColor: Theme Color
-  pureLayoutModel: Layout Model
+  pureMenuLayout: Menu Layout
   pureVerticalTip: The menu on the left is familiar and friendly
   pureHorizontalTip: Top menu, concise overview
   pureMixTip: Mixed menu, flexible
@@ -54,6 +54,10 @@ panel:
   pureTagsStyleCardTip: Card tags for efficient browsing
   pureTagsStyleChrome: Chrome
   pureTagsStyleChromeTip: Chrome style is classic and elegant
+  pureFullScreenWatermark: FullScreen Watermark
+  pureEnableWatermark: Watermark
+  pureWatermarkText: Text
+  pureWatermarkTextPlaceholder: Please enter text
   pureInterfaceDisplay: Interface Display
   pureGreyModel: Grey Model
   pureWeakModel: Weak Model
@@ -67,19 +71,8 @@ menus:
   purePageNotFound: "404"
   pureAccessDenied: "403"
   pureServerError: "500"
-  purePermission: Permission Manage
-  purePermissionPage: Page Permission
-  purePermissionButton: Button Permission
-  purePermissionButtonRouter: Route return button permission
-  purePermissionButtonLogin: Login interface return button permission
 status:
   pureLoad: Loading...
-  pureMessage: Message
-  pureNotify: Notify
-  pureTodo: Todo
-  pureNoMessage: No Message
-  pureNoNotify: No Notify
-  pureNoTodo: No Todo
 login:
   pureUsername: Username
   purePassword: Password
@@ -89,3 +82,71 @@ login:
   pureUsernameReg: Please enter username
   purePassWordReg: Please enter password
   purePassWordRuleReg: The password format should be any combination of 8-18 digits
+  pureLoginExpired: Login expired, please login again
+account:
+  back: Back
+  profile: Profile
+  preferences: Preferences
+  securityLog: Security Log
+  management: Account Management
+  avatar: Avatar
+  updateAvatar: Update Avatar
+  nickname: Nickname
+  nicknameRequired: Please enter a nickname
+  email: Email
+  phone: Phone
+  description: Description
+  editAvatar: Edit Avatar
+  cancel: Cancel
+  confirm: Confirm
+  updateInfo: Update Profile
+  updateInfoSuccess: Profile updated
+  updateAvatarSuccess: Avatar updated
+  updateAvatarFail: Failed to update avatar
+  submitError: Submission failed
+  nicknamePlaceholder: Enter a nickname
+  emailPlaceholder: Enter an email address
+  phonePlaceholder: Enter a phone number
+  descriptionPlaceholder: Enter a description
+  securityNotice: Security Alerts
+  securityNoticeDesc: Receive in-app alerts when account security details change
+  systemNotice: System Messages
+  systemNoticeDesc: Receive system messages in the notification center
+  todoNotice: Task Notifications
+  todoNoticeDesc: Receive task notifications in the notification center
+  yes: "Yes"
+  no: "No"
+  settingUpdated: Setting updated
+  detail: Details
+  ipAddress: IP Address
+  address: Location
+  operatingSystem: Operating System
+  browser: Browser
+  time: Time
+  password: Password
+  passwordSet: A login password is configured
+  securityPhone: Security Phone
+  phoneUnbound: No security phone is linked
+  securityQuestion: Security Question
+  questionUnset: No security question is configured
+  backupEmail: Backup Email
+  emailUnbound: No backup email is linked
+  edit: Edit
+  integrateApi: Connect this action to your business API
+tableBar:
+  pureList: List
+  pureLarge: Large
+  pureDefault: Default
+  pureSmall: Small
+  pureColumnSettings: ColumnSettings
+  pureCollapse: Collapse
+  pureExpand: Expand
+  pureRefresh: Refresh
+  pureDensity: Density
+  pureColumnDisplay: ColumnDisplay
+  pureReset: Reset
+  pureExitFullScreen: ExitFullScreen
+  pureFullScreen: FullScreen
+  purePinLeft: Pin Left
+  purePinRight: Pin Right
+  pureUnpin: Unpin

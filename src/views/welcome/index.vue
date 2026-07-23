@@ -1,9 +1,15 @@
 <script setup lang="ts">
+import { useI18n } from "vue-i18n";
+
 defineOptions({
   name: "Welcome"
 });
+
+const { t } = useI18n();
 </script>
 
 <template>
-  <h1>Pure-Admin-Thin（国际化版本）</h1>
+  <el-card shadow="never">
+    <h1 class="text-xl font-medium">{{ t("menus.pureHome") }}</h1>
+  </el-card>
 </template>

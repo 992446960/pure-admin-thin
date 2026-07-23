@@ -7,7 +7,7 @@ export default [
     name: "Login",
     component: () => import("@/views/login/index.vue"),
     meta: {
-      title: $t("menus.pureLogin"),
+      title: "menus.pureLogin",
       showLink: false
     }
   },
@@ -17,7 +17,7 @@ export default [
     name: "AccessDenied",
     component: () => import("@/views/error/403.vue"),
     meta: {
-      title: $t("menus.pureAccessDenied"),
+      title: "menus.pureAccessDenied",
       showLink: false
     }
   },
@@ -27,7 +27,7 @@ export default [
     name: "ServerError",
     component: () => import("@/views/error/500.vue"),
     meta: {
-      title: $t("menus.pureServerError"),
+      title: "menus.pureServerError",
       showLink: false
     }
   },
@@ -35,7 +35,7 @@ export default [
     path: "/redirect",
     component: Layout,
     meta: {
-      title: $t("status.pureLoad"),
+      title: "status.pureLoad",
       showLink: false
     },
     children: [
@@ -45,5 +45,14 @@ export default [
         component: () => import("@/layout/redirect.vue")
       }
     ]
+  },
+  {
+    path: "/account-settings",
+    name: "AccountSettings",
+    component: () => import("@/views/account-settings/index.vue"),
+    meta: {
+      title: $t("buttons.pureAccountSettings"),
+      showLink: false
+    }
   }
 ] satisfies Array<RouteConfigsTable>;
