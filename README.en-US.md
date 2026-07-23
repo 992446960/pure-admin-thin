@@ -1,4 +1,4 @@
-<h1>vue-pure-admin Lite Edition（i18n version）</h1>
+<h1>vue-pure-admin Lite Edition (i18n v7)</h1>
 
 [![license](https://img.shields.io/github/license/pure-admin/vue-pure-admin.svg)](LICENSE)
 
@@ -6,34 +6,37 @@
 
 ## Introduce
 
-The simplified version is based on the shelf extracted from [vue-pure-admin](https://github.com/pure-admin/vue-pure-admin), which contains main functions and is more suitable for actual project development. The packaged size is introduced globally [element-plus](https://element-plus.org) is still below `2.3MB`, and the full version of the code will be permanently synchronized. After enabling `brotli` compression and `cdn` to replace the local library mode, the package size is less than `350kb`
+This project is an internationalized lite edition based on [vue-pure-admin v7.0.0](https://github.com/pure-admin/vue-pure-admin/tree/v7.0.0). It keeps the core admin capabilities, including layout, routing, permissions, multi-tabs, KeepAlive, themes, i18n, HTTP utilities, and basic account settings, and can be used directly as a Vue 3 admin template.
 
-## Supporting video
+## Branch
 
-[Click me to view UI design](https://www.bilibili.com/video/BV17g411T7rq)  
-[Click me to view the rapid development tutorial](https://www.bilibili.com/video/BV1kg411v7QT)
+The current branch is `i18n-v7.0`. For the official non-i18n edition, visit [pure-admin-thin](https://github.com/pure-admin/pure-admin-thin).
 
-## Nanny-level documents
+## Requirements
 
-[Click me to view vue-pure-admin documentation](https://pure-admin.cn/)  
-[Click me to view @pureadmin/utils documentation](https://pure-admin-utils.netlify.app)
+- Node.js `^20.19.0 || >=22.13.0`
+- pnpm `>=9`
 
-## Premium service
+## Quick start
 
-[Click me to view details](https://pure-admin.cn/pages/service/)
+```bash
+pnpm install
+pnpm dev
+```
 
-## Preview
+## Build and checks
 
-[Click me to view the preview station](https://pure-admin-thin.netlify.app/#/login)
+```bash
+pnpm typecheck
+pnpm build
+pnpm build:staging
+```
 
-## Maintainer
+## Upstream and documentation
 
-[xiaoxian521](https://github.com/xiaoxian521)
-
-## ⚠️ Attention
-
-The Lite version does not accept any issues and prs. If you have any questions, please go to the full version [issues](https://github.com/pure-admin/vue-pure-admin/issues/new/choose) to mention, thank you!
+- [vue-pure-admin v7.0.0 source](https://github.com/pure-admin/vue-pure-admin/tree/v7.0.0)
+- [Pure Admin documentation](https://pure-admin.cn/)
 
 ## License
 
-[MIT © 2020-present, pure-admin](./LICENSE)
+This project follows the Pure Admin [MIT License](./LICENSE).
